@@ -1,0 +1,41 @@
+# OS
+Thumbs.db
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pytest_cache/
+.mypy_cache/
+.venv/
+.env
+.env.*
+
+# Node
+node_modules/
+.next/
+out/
+coverage/
+
+# Data artifacts
+data/embeddings/
+data/cache/
+data/sources/
+data/qdrant/
+data/uploads/
+!data/sources/README.md
+
+# Generated assets
+frontend/.next/
+frontend/out/
+
+# VS Code
+.vscode/
+
+# Misc
+.idea/
+*.log
+.specstory/
+docs/openrouter-chats/
