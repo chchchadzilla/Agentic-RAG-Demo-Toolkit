@@ -60,7 +60,7 @@ export default function ChatPanel() {
           <div className="flex h-[28rem] flex-col gap-3 overflow-y-auto rounded-2xl border border-white/10 bg-slate-900/40 p-4 text-sm shadow-inner">
             {!messages.length && !loading && (
               <p className="text-center text-slate-400">
-                Ask about forbearance, repayment options, or internal process docs to see the agent cite sources.
+                To test if model is pulling accurate info, first goto the igestion tab and ensure all documents have been ingested, then ask about a line from one of the docs...
               </p>
             )}
             {messages.map((msg: Message, idx: number) => (
@@ -105,7 +105,7 @@ export default function ChatPanel() {
                 id="chat-input"
                 rows={input.split("\n").length < 3 ? input.split("\n").length || 1 : 3}
                 className="flex-1 rounded-2xl border border-white/20 bg-white/10 px-4 py-3 text-base text-white placeholder:text-slate-400 focus:border-sky-400 focus:outline-none focus:ring-2 focus:ring-sky-500/40 md:min-h-[3.25rem]"
-                placeholder="Ask about deferment rules or policy steps…"
+                placeholder="Ask about your documents/files the model has ingested..."
                 value={input}
                 onKeyDown={handleKeyDown}
                 onChange={(event: ChangeEvent<HTMLTextAreaElement>) => setInput(event.target.value)}
