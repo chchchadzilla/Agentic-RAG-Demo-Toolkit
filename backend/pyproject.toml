@@ -1,0 +1,42 @@
+[project]
+name = "agentic-rag-demo"
+version = "0.1.0"
+description = "FastAPI backend for an agentic RAG assistant demo"
+requires-python = ">=3.11,<3.13"
+authors = [{name = "Demo Maintainers", email = "oss@example.com"}]
+readme = "README.md"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.30.0",
+    "pydantic-settings>=2.3.0",
+    "langchain>=0.3.2",
+    "langchain-text-splitters>=0.1.0",
+    "langchain-community>=0.3.1",
+    "langchain-huggingface>=0.1.0",
+    "langchain-qdrant>=0.1.0",
+    "langchain-openai>=0.1.7",
+    "qdrant-client>=1.11.0,<1.13",
+    "sentence-transformers>=3.0.1",
+    "lxml>=4.9.0",
+    "python-dotenv>=1.0.1",
+    "httpx>=0.27.0",
+    "structlog>=24.1.0",
+    "pypdf>=4.3.1",
+    "beautifulsoup4>=4.12.3"
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8.3.0", "pytest-asyncio>=0.23.0", "httpx>=0.27.0"]
+dev = ["ruff>=0.6.5"]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["app"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+pythonpath = ["app"]
+addopts = "-q"

@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply text-slate-100;
+}
+
+.markdown-body {
+  @apply space-y-3 text-slate-100;
+}
+
+.markdown-body ul,
+.markdown-body ol {
+  @apply ml-5 space-y-1;
+}
+
+.markdown-body li {
+  @apply leading-relaxed;
+}
+
+.markdown-body code {
+  @apply rounded bg-slate-900/70 px-1 py-0.5 text-xs font-mono text-lime-200;
+}
